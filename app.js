@@ -5,12 +5,13 @@ import { getFirestore, collection, doc, getDoc, setDoc, addDoc, updateDoc, delet
 // Firebase Console → Project settings → Your apps → Web app config.
 // Paste your own project's values below. Never paste a service-account/private key here.
 const firebaseConfig = {
-  apiKey: 'PASTE_API_KEY_HERE',
-  authDomain: 'PASTE_PROJECT_ID_HERE.firebaseapp.com',
-  projectId: 'PASTE_PROJECT_ID_HERE',
-  storageBucket: 'PASTE_PROJECT_ID_HERE.firebasestorage.app',
-  messagingSenderId: 'PASTE_MESSAGING_SENDER_ID_HERE',
-  appId: 'PASTE_APP_ID_HERE'
+apiKey: 'AIzaSyDuA7oESlwCX3gB0wsOf4qnlXitcaX3KK8',
+  authDomain: 'crimsonwav.firebaseapp.com',
+  projectId: 'crimsonwav',
+  storageBucket: 'crimsonwav.firebasestorage.app',
+  messagingSenderId: '436312872377',
+  appId: '1:436312872377:web:8d0882b0b31c068faf5268',
+  measurementId: 'G-DH3VP9F2VD'
 };
 
 const firebaseReady = Object.values(firebaseConfig).every(value => value && !value.startsWith('PASTE_'));
